@@ -5,11 +5,6 @@ This project makes a colored cloak *disappear in real-time video* by detecting t
 
 ---
 
-## 📸 Demo  
-![Demo GIF](demo.gif)  
-*(Replace with your own demo GIF or video link)*  
-
----
 
 ## ⚙️ Tech Stack  
 - 🐍 **Python**  
